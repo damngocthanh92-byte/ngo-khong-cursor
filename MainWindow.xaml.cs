@@ -227,7 +227,9 @@ public partial class MainWindow : Window
         writer.Write((ushort)0); writer.Write((ushort)2); writer.Write((ushort)1);
         writer.Write((byte)size); writer.Write((byte)size); writer.Write((byte)0); writer.Write((byte)0);
         writer.Write((ushort)(state == CharacterState.Point ? 14 : 32));
-        writer.Write((ushort)(state == CharacterState.Point ? 36 : 42)); writer.Write(0); writer.Write(22);
+        writer.Write((ushort)(state == CharacterState.Point ? 36 : 42));
+        writer.Write(40 + pixels.Length + xor.Length);
+        writer.Write(22);
         writer.Write(40); writer.Write(size); writer.Write(size*2); writer.Write((ushort)1); writer.Write((ushort)32);
         writer.Write(0); writer.Write(pixels.Length + size*8); writer.Write(0); writer.Write(0); writer.Write(0); writer.Write(0);
         for (var y=size-1;y>=0;y--) writer.Write(pixels,y*size*4,size*4);

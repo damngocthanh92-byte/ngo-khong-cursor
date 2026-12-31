@@ -1,6 +1,6 @@
 # Ngộ Không · Con trỏ huyền thoại
 
-Ứng dụng WPF cho Windows 11 64-bit, viết bằng .NET 8. Nhân vật và hai bộ con trỏ được vẽ bằng vector trong ứng dụng, không cần tải ảnh hay driver.
+Ứng dụng WPF cho Windows 11 64-bit, viết bằng .NET 8. Nhân vật và hai bộ con trỏ được vẽ bằng vector trong ứng dụng, không cần tải ảnh hay driver. Bản 1.0.1 sửa header `.cur` để Windows nạp được ảnh con trỏ.
 
 - Rê nhanh: chuyển con trỏ sang tư thế cưỡi mây.
 - Rê chậm hoặc dừng: chuyển sang tư thế cầm gậy chỉ đường.

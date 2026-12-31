@@ -1,5 +1,5 @@
 #define AppName "Ngo Khong - Con tro huyen thoai"
-#define AppVersion "1.0.0"
+#define AppVersion "1.0.1"
 #define AppExe "SunWukongCursor.exe"
 
 [Setup]
